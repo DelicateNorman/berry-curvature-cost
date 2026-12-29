@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="445" viewBox="0 0 960 445">
+<defs><clipPath id="box"><rect width="460" height="392" rx="12"/></clipPath></defs>
+<rect width="460" height="392" rx="12" fill="#f2f7f8"/><rect x="500" width="460" height="392" rx="12" fill="#f2f7f8"/>
+<g clip-path="url(#box)">
+<polygon points="-111.613,537.613 81.613,589.387 133.387,537.613 81.613,344.387 -111.613,292.613 -163.387,344.387" stroke="#79919b" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<polygon points="-111.613,292.613 81.613,344.387 133.387,292.613 81.613,99.387 -111.613,47.613 -163.387,99.387" stroke="#79919b" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<polygon points="-111.613,47.613 81.613,99.387 133.387,47.613 81.613,-145.613 -111.613,-197.387 -163.387,-145.613" stroke="#79919b" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<polygon points="133.387,537.613 326.613,589.387 378.387,537.613 326.613,344.387 133.387,292.613 81.613,344.387" stroke="#79919b" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<polygon points="133.387,292.613 326.613,344.387 378.387,292.613 326.613,99.387 133.387,47.613 81.613,99.387" stroke="#79919b" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<polygon points="133.387,47.613 326.613,99.387 378.387,47.613 326.613,-145.613 133.387,-197.387 81.613,-145.613" stroke="#79919b" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<polygon points="378.387,537.613 571.613,589.387 623.387,537.613 571.613,344.387 378.387,292.613 326.613,344.387" stroke="#79919b" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<polygon points="378.387,292.613 571.613,344.387 623.387,292.613 571.613,99.387 378.387,47.613 326.613,99.387" stroke="#79919b" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<polygon points="378.387,47.613 571.613,99.387 623.387,47.613 571.613,-145.613 378.387,-197.387 326.613,-145.613" stroke="#79919b" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<polygon points="133.387,292.613 326.613,344.387 378.387,292.613 326.613,99.387 133.387,47.613 81.613,99.387" stroke="#056457" stroke-width="4" fill="#d0eee6" stroke-linejoin="round"/>
+<rect x="107.5" y="73.5" width="245" height="245" stroke="#162f4c" fill="none" stroke-width="2" stroke-dasharray="6,6"/>
+</g>
+<polygon points="611.699,314.301 848.301,377.699 911.699,314.301 848.301,77.699 611.699,14.301 548.301,77.699" stroke="#056457" stroke-width="4" fill="#e2f1ee" stroke-linejoin="round"/>
+<polygon points="627.620,298.380 842.474,355.949 889.949,308.474 832.380,93.620 617.526,36.051 570.051,83.526" stroke="#729b9b" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<polygon points="643.542,282.458 836.646,334.200 868.200,302.646 816.458,109.542 623.354,57.800 591.800,89.354" stroke="#729b9b" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<polygon points="659.464,266.536 830.818,312.450 846.450,296.818 800.536,125.464 629.182,79.550 613.550,95.182" stroke="#729b9b" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<polygon points="690.082,235.918 799.139,265.139 769.918,156.082 660.861,126.861" stroke="#729b9b" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<polygon points="704.779,221.221 773.683,239.683 755.221,170.779 686.317,152.317" stroke="#729b9b" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<polygon points="719.476,206.524 748.228,214.228 740.524,185.476 711.772,177.772" stroke="#729b9b" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<polygon points="675.096,250.904 825.096,291.096 784.904,141.096 634.904,100.904" stroke="#b45628" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<text x="230" y="428" text-anchor="middle" fill="#162f4c" font-family="DejaVu Sans" font-size="20">Fundamental cell and square lattice</text>
+<text x="730" y="428" text-anchor="middle" fill="#162f4c" font-family="DejaVu Sans" font-size="20">Inner levels and loss of two sides</text>
+</svg>
